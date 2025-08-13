@@ -1,0 +1,747 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 50;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		0704F81921C0205800443F74 /* ContactListViewControllerDefault.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0704F81821C0205800443F74 /* ContactListViewControllerDefault.swift */; };
+		0733316F21C1335300B3A458 /* ContactListVCWithSHSearchbarFloating.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0733316E21C1335300B3A458 /* ContactListVCWithSHSearchbarFloating.swift */; };
+		0733317121C13BD600B3A458 /* SearchbarTitleView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0733317021C13BD600B3A458 /* SearchbarTitleView.swift */; };
+		0739479A21921A1C00F621C2 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0739479921921A1C00F621C2 /* AppDelegate.swift */; };
+		0739479C21921A1C00F621C2 /* ContactListViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0739479B21921A1C00F621C2 /* ContactListViewController.swift */; };
+		0739479E21921A1C00F621C2 /* SecondViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0739479D21921A1C00F621C2 /* SecondViewController.swift */; };
+		073947A121921A1C00F621C2 /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 0739479F21921A1C00F621C2 /* Main.storyboard */; };
+		073947A321921A1E00F621C2 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 073947A221921A1E00F621C2 /* Assets.xcassets */; };
+		073947A621921A1E00F621C2 /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 073947A421921A1E00F621C2 /* LaunchScreen.storyboard */; };
+		0743CA9321C58538001361E8 /* XMPPConnection.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0743CA9221C58538001361E8 /* XMPPConnection.swift */; };
+		0743CA9521C58662001361E8 /* XMPPHandler.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0743CA9421C58662001361E8 /* XMPPHandler.swift */; };
+		0743CA9721C58686001361E8 /* XMPPHandlerDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0743CA9621C58686001361E8 /* XMPPHandlerDelegate.swift */; };
+		0743CA9921C586B1001361E8 /* XMPPUtils.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0743CA9821C586B1001361E8 /* XMPPUtils.swift */; };
+		0743CA9C21C586F2001361E8 /* TestXMPPDatabaseImpl.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0743CA9B21C586F2001361E8 /* TestXMPPDatabaseImpl.swift */; };
+		0743CA9E21C58742001361E8 /* RealmManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0743CA9D21C58742001361E8 /* RealmManager.swift */; };
+		0743CAA021C5878D001361E8 /* ReachabilityManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0743CA9F21C5878D001361E8 /* ReachabilityManager.swift */; };
+		0743CAA221C587B5001361E8 /* PushNotification.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0743CAA121C587B5001361E8 /* PushNotification.swift */; };
+		0743CAA421C587D6001361E8 /* PrivacyLists.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0743CAA321C587D6001361E8 /* PrivacyLists.swift */; };
+		0743CAA821C58833001361E8 /* NumberUtils.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0743CAA721C58833001361E8 /* NumberUtils.swift */; };
+		0743CAAA21C588FE001361E8 /* MucLight.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0743CAA921C588FE001361E8 /* MucLight.swift */; };
+		0743CAAC21C58916001361E8 /* MucLightDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0743CAAB21C58916001361E8 /* MucLightDelegate.swift */; };
+		0743CAAE21C5896A001361E8 /* MessageModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0743CAAD21C5896A001361E8 /* MessageModel.swift */; };
+		0743CAB021C5898D001361E8 /* MessageHandlerDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0743CAAF21C5898D001361E8 /* MessageHandlerDelegate.swift */; };
+		0743CAB221C589BE001361E8 /* MessageHandler.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0743CAB121C589BE001361E8 /* MessageHandler.swift */; };
+		0743CAB421C58A0E001361E8 /* MessageEnums.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0743CAB321C58A0E001361E8 /* MessageEnums.swift */; };
+		0743CAB621C58A51001361E8 /* MessageDao.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0743CAB521C58A51001361E8 /* MessageDao.swift */; };
+		0743CAB821C58A6D001361E8 /* MessageArchive.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0743CAB721C58A6D001361E8 /* MessageArchive.swift */; };
+		0743CABA21C58A95001361E8 /* DateTime.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0743CAB921C58A95001361E8 /* DateTime.swift */; };
+		0743CABC21C58AB2001361E8 /* DatabaseProtocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0743CABB21C58AB2001361E8 /* DatabaseProtocol.swift */; };
+		0743CABE21C58AD0001361E8 /* ConversationModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0743CABD21C58AD0001361E8 /* ConversationModel.swift */; };
+		0743CAC021C58AFD001361E8 /* ConversationDao.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0743CABF21C58AFD001361E8 /* ConversationDao.swift */; };
+		0743CAC221C58B28001361E8 /* RequestUtils.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0743CAC121C58B28001361E8 /* RequestUtils.swift */; };
+		0743CAC421C58B53001361E8 /* CncUtils.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0743CAC321C58B53001361E8 /* CncUtils.swift */; };
+		0743CAC721C58B7F001361E8 /* Constants.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0743CAC621C58B7F001361E8 /* Constants.swift */; };
+		0743CACB21C58FB9001361E8 /* OTRStreamManagementYapStorage.m in Sources */ = {isa = PBXBuildFile; fileRef = 0743CACA21C58FB9001361E8 /* OTRStreamManagementYapStorage.m */; };
+		0743CACE21C5904A001361E8 /* OTRStreamManagementStorageObject.m in Sources */ = {isa = PBXBuildFile; fileRef = 0743CACD21C5904A001361E8 /* OTRStreamManagementStorageObject.m */; };
+		0743CAD121C590BB001361E8 /* OTRYapDatabaseObject.m in Sources */ = {isa = PBXBuildFile; fileRef = 0743CAD021C590BB001361E8 /* OTRYapDatabaseObject.m */; };
+		07CBD0BE2194D34B001A1A50 /* Contact.swift in Sources */ = {isa = PBXBuildFile; fileRef = 07CBD0BD2194D34B001A1A50 /* Contact.swift */; };
+		07CBD0C02194D645001A1A50 /* PhoneDetails.swift in Sources */ = {isa = PBXBuildFile; fileRef = 07CBD0BF2194D645001A1A50 /* PhoneDetails.swift */; };
+		07E8F58321B93165006A10D5 /* DialPadController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 07E8F58221B93165006A10D5 /* DialPadController.swift */; };
+		7543BB43D629F3F39171B180 /* Pods_CheckNCall.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 0817BC87DBD6D94495AB6AED /* Pods_CheckNCall.framework */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		0704F81821C0205800443F74 /* ContactListViewControllerDefault.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContactListViewControllerDefault.swift; sourceTree = "<group>"; };
+		0733316E21C1335300B3A458 /* ContactListVCWithSHSearchbarFloating.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContactListVCWithSHSearchbarFloating.swift; sourceTree = "<group>"; };
+		0733317021C13BD600B3A458 /* SearchbarTitleView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SearchbarTitleView.swift; sourceTree = "<group>"; };
+		0739479621921A1C00F621C2 /* CheckNCall.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = CheckNCall.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		0739479921921A1C00F621C2 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		0739479B21921A1C00F621C2 /* ContactListViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContactListViewController.swift; sourceTree = "<group>"; };
+		0739479D21921A1C00F621C2 /* SecondViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SecondViewController.swift; sourceTree = "<group>"; };
+		073947A021921A1C00F621C2 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
+		073947A221921A1E00F621C2 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		073947A521921A1E00F621C2 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
+		073947A721921A1E00F621C2 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		0743CA9221C58538001361E8 /* XMPPConnection.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = XMPPConnection.swift; sourceTree = "<group>"; };
+		0743CA9421C58662001361E8 /* XMPPHandler.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = XMPPHandler.swift; sourceTree = "<group>"; };
+		0743CA9621C58686001361E8 /* XMPPHandlerDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = XMPPHandlerDelegate.swift; sourceTree = "<group>"; };
+		0743CA9821C586B1001361E8 /* XMPPUtils.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = XMPPUtils.swift; sourceTree = "<group>"; };
+		0743CA9B21C586F2001361E8 /* TestXMPPDatabaseImpl.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TestXMPPDatabaseImpl.swift; sourceTree = "<group>"; };
+		0743CA9D21C58742001361E8 /* RealmManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RealmManager.swift; sourceTree = "<group>"; };
+		0743CA9F21C5878D001361E8 /* ReachabilityManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReachabilityManager.swift; sourceTree = "<group>"; };
+		0743CAA121C587B5001361E8 /* PushNotification.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PushNotification.swift; sourceTree = "<group>"; };
+		0743CAA321C587D6001361E8 /* PrivacyLists.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PrivacyLists.swift; sourceTree = "<group>"; };
+		0743CAA721C58833001361E8 /* NumberUtils.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NumberUtils.swift; sourceTree = "<group>"; };
+		0743CAA921C588FE001361E8 /* MucLight.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MucLight.swift; sourceTree = "<group>"; };
+		0743CAAB21C58916001361E8 /* MucLightDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MucLightDelegate.swift; sourceTree = "<group>"; };
+		0743CAAD21C5896A001361E8 /* MessageModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MessageModel.swift; sourceTree = "<group>"; };
+		0743CAAF21C5898D001361E8 /* MessageHandlerDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MessageHandlerDelegate.swift; sourceTree = "<group>"; };
+		0743CAB121C589BE001361E8 /* MessageHandler.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MessageHandler.swift; sourceTree = "<group>"; };
+		0743CAB321C58A0E001361E8 /* MessageEnums.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MessageEnums.swift; sourceTree = "<group>"; };
+		0743CAB521C58A51001361E8 /* MessageDao.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MessageDao.swift; sourceTree = "<group>"; };
+		0743CAB721C58A6D001361E8 /* MessageArchive.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MessageArchive.swift; sourceTree = "<group>"; };
+		0743CAB921C58A95001361E8 /* DateTime.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DateTime.swift; sourceTree = "<group>"; };
+		0743CABB21C58AB2001361E8 /* DatabaseProtocol.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DatabaseProtocol.swift; sourceTree = "<group>"; };
+		0743CABD21C58AD0001361E8 /* ConversationModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConversationModel.swift; sourceTree = "<group>"; };
+		0743CABF21C58AFD001361E8 /* ConversationDao.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConversationDao.swift; sourceTree = "<group>"; };
+		0743CAC121C58B28001361E8 /* RequestUtils.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RequestUtils.swift; sourceTree = "<group>"; };
+		0743CAC321C58B53001361E8 /* CncUtils.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CncUtils.swift; sourceTree = "<group>"; };
+		0743CAC621C58B7F001361E8 /* Constants.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Constants.swift; sourceTree = "<group>"; };
+		0743CAC821C58EC0001361E8 /* OTRStreamManagementYapStorage.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = OTRStreamManagementYapStorage.h; sourceTree = "<group>"; };
+		0743CAC921C58FB9001361E8 /* CheckNCall-Bridging-Header.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "CheckNCall-Bridging-Header.h"; sourceTree = "<group>"; };
+		0743CACA21C58FB9001361E8 /* OTRStreamManagementYapStorage.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = OTRStreamManagementYapStorage.m; sourceTree = "<group>"; };
+		0743CACC21C59002001361E8 /* OTRStreamManagementStorageObject.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = OTRStreamManagementStorageObject.h; sourceTree = "<group>"; };
+		0743CACD21C5904A001361E8 /* OTRStreamManagementStorageObject.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = OTRStreamManagementStorageObject.m; sourceTree = "<group>"; };
+		0743CACF21C5906E001361E8 /* OTRYapDatabaseObject.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = OTRYapDatabaseObject.h; sourceTree = "<group>"; };
+		0743CAD021C590BB001361E8 /* OTRYapDatabaseObject.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = OTRYapDatabaseObject.m; sourceTree = "<group>"; };
+		07CBD0BD2194D34B001A1A50 /* Contact.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Contact.swift; sourceTree = "<group>"; };
+		07CBD0BF2194D645001A1A50 /* PhoneDetails.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PhoneDetails.swift; sourceTree = "<group>"; };
+		07E8F58221B93165006A10D5 /* DialPadController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DialPadController.swift; sourceTree = "<group>"; };
+		0817BC87DBD6D94495AB6AED /* Pods_CheckNCall.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_CheckNCall.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		1D14234AD3C960D3C1310FA4 /* Pods-CheckNCall.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-CheckNCall.release.xcconfig"; path = "Pods/Target Support Files/Pods-CheckNCall/Pods-CheckNCall.release.xcconfig"; sourceTree = "<group>"; };
+		25C1F24B9C7527838DF43264 /* Pods-CheckNCall.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-CheckNCall.debug.xcconfig"; path = "Pods/Target Support Files/Pods-CheckNCall/Pods-CheckNCall.debug.xcconfig"; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		0739479321921A1C00F621C2 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				7543BB43D629F3F39171B180 /* Pods_CheckNCall.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		0739478D21921A1C00F621C2 = {
+			isa = PBXGroup;
+			children = (
+				0739479821921A1C00F621C2 /* CheckNCall */,
+				0739479721921A1C00F621C2 /* Products */,
+				AC2CB06B02D339019D2A0573 /* Pods */,
+				0EB195E88A3E577A639B5406 /* Frameworks */,
+			);
+			sourceTree = "<group>";
+		};
+		0739479721921A1C00F621C2 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				0739479621921A1C00F621C2 /* CheckNCall.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		0739479821921A1C00F621C2 /* CheckNCall */ = {
+			isa = PBXGroup;
+			children = (
+				0743CAA521C5881D001361E8 /* Global */,
+				0743CA8E21C5849E001361E8 /* XMPP */,
+				0743CA8A21C58476001361E8 /* Requests */,
+				07CBD0B821949730001A1A50 /* Dialpad */,
+				07CBD0B621949714001A1A50 /* Contacts */,
+				0739479921921A1C00F621C2 /* AppDelegate.swift */,
+				0739479D21921A1C00F621C2 /* SecondViewController.swift */,
+				0739479F21921A1C00F621C2 /* Main.storyboard */,
+				073947A221921A1E00F621C2 /* Assets.xcassets */,
+				073947A421921A1E00F621C2 /* LaunchScreen.storyboard */,
+				073947A721921A1E00F621C2 /* Info.plist */,
+			);
+			path = CheckNCall;
+			sourceTree = "<group>";
+		};
+		0743CA8A21C58476001361E8 /* Requests */ = {
+			isa = PBXGroup;
+			children = (
+				0743CAD321C592D5001361E8 /* Views */,
+				0743CAD221C592AC001361E8 /* Controllers */,
+				0743CA8D21C58498001361E8 /* Utils */,
+				0743CA8C21C58490001361E8 /* Models */,
+				0743CA8B21C5848B001361E8 /* Enums */,
+			);
+			path = Requests;
+			sourceTree = "<group>";
+		};
+		0743CA8B21C5848B001361E8 /* Enums */ = {
+			isa = PBXGroup;
+			children = (
+				0743CAB321C58A0E001361E8 /* MessageEnums.swift */,
+			);
+			path = Enums;
+			sourceTree = "<group>";
+		};
+		0743CA8C21C58490001361E8 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				0743CAAD21C5896A001361E8 /* MessageModel.swift */,
+				0743CABD21C58AD0001361E8 /* ConversationModel.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		0743CA8D21C58498001361E8 /* Utils */ = {
+			isa = PBXGroup;
+			children = (
+				0743CAC121C58B28001361E8 /* RequestUtils.swift */,
+			);
+			path = Utils;
+			sourceTree = "<group>";
+		};
+		0743CA8E21C5849E001361E8 /* XMPP */ = {
+			isa = PBXGroup;
+			children = (
+				0743CA9A21C586D9001361E8 /* Tests */,
+				0743CA9121C584D3001361E8 /* StreamManagement */,
+				0743CA9021C584CD001361E8 /* Utils */,
+				0743CA8F21C584C7001361E8 /* Database */,
+				0743CA9221C58538001361E8 /* XMPPConnection.swift */,
+				0743CA9421C58662001361E8 /* XMPPHandler.swift */,
+				0743CA9621C58686001361E8 /* XMPPHandlerDelegate.swift */,
+				0743CAB721C58A6D001361E8 /* MessageArchive.swift */,
+				0743CAAF21C5898D001361E8 /* MessageHandlerDelegate.swift */,
+				0743CAB121C589BE001361E8 /* MessageHandler.swift */,
+				0743CAA121C587B5001361E8 /* PushNotification.swift */,
+				0743CAA321C587D6001361E8 /* PrivacyLists.swift */,
+				0743CAA921C588FE001361E8 /* MucLight.swift */,
+				0743CAAB21C58916001361E8 /* MucLightDelegate.swift */,
+			);
+			name = XMPP;
+			path = "New Group";
+			sourceTree = "<group>";
+		};
+		0743CA8F21C584C7001361E8 /* Database */ = {
+			isa = PBXGroup;
+			children = (
+				0743CA9D21C58742001361E8 /* RealmManager.swift */,
+				0743CAB521C58A51001361E8 /* MessageDao.swift */,
+				0743CABB21C58AB2001361E8 /* DatabaseProtocol.swift */,
+				0743CABF21C58AFD001361E8 /* ConversationDao.swift */,
+			);
+			path = Database;
+			sourceTree = "<group>";
+		};
+		0743CA9021C584CD001361E8 /* Utils */ = {
+			isa = PBXGroup;
+			children = (
+				0743CA9821C586B1001361E8 /* XMPPUtils.swift */,
+				0743CA9F21C5878D001361E8 /* ReachabilityManager.swift */,
+			);
+			path = Utils;
+			sourceTree = "<group>";
+		};
+		0743CA9121C584D3001361E8 /* StreamManagement */ = {
+			isa = PBXGroup;
+			children = (
+				0743CAC821C58EC0001361E8 /* OTRStreamManagementYapStorage.h */,
+				0743CACA21C58FB9001361E8 /* OTRStreamManagementYapStorage.m */,
+				0743CAC921C58FB9001361E8 /* CheckNCall-Bridging-Header.h */,
+				0743CACC21C59002001361E8 /* OTRStreamManagementStorageObject.h */,
+				0743CACD21C5904A001361E8 /* OTRStreamManagementStorageObject.m */,
+				0743CACF21C5906E001361E8 /* OTRYapDatabaseObject.h */,
+				0743CAD021C590BB001361E8 /* OTRYapDatabaseObject.m */,
+			);
+			path = StreamManagement;
+			sourceTree = "<group>";
+		};
+		0743CA9A21C586D9001361E8 /* Tests */ = {
+			isa = PBXGroup;
+			children = (
+				0743CA9B21C586F2001361E8 /* TestXMPPDatabaseImpl.swift */,
+			);
+			path = Tests;
+			sourceTree = "<group>";
+		};
+		0743CAA521C5881D001361E8 /* Global */ = {
+			isa = PBXGroup;
+			children = (
+				0743CAC521C58B71001361E8 /* Enums */,
+				0743CAA621C58826001361E8 /* Utils */,
+			);
+			path = Global;
+			sourceTree = "<group>";
+		};
+		0743CAA621C58826001361E8 /* Utils */ = {
+			isa = PBXGroup;
+			children = (
+				0743CAA721C58833001361E8 /* NumberUtils.swift */,
+				0743CAB921C58A95001361E8 /* DateTime.swift */,
+				0743CAC321C58B53001361E8 /* CncUtils.swift */,
+			);
+			path = Utils;
+			sourceTree = "<group>";
+		};
+		0743CAC521C58B71001361E8 /* Enums */ = {
+			isa = PBXGroup;
+			children = (
+				0743CAC621C58B7F001361E8 /* Constants.swift */,
+			);
+			path = Enums;
+			sourceTree = "<group>";
+		};
+		0743CAD221C592AC001361E8 /* Controllers */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = Controllers;
+			sourceTree = "<group>";
+		};
+		0743CAD321C592D5001361E8 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		07CBD0B621949714001A1A50 /* Contacts */ = {
+			isa = PBXGroup;
+			children = (
+				07CBD0BC21949773001A1A50 /* Controllers */,
+				07CBD0BB21949755001A1A50 /* Views */,
+				07CBD0BA2194974F001A1A50 /* Models */,
+			);
+			path = Contacts;
+			sourceTree = "<group>";
+		};
+		07CBD0B821949730001A1A50 /* Dialpad */ = {
+			isa = PBXGroup;
+			children = (
+				07E8F58221B93165006A10D5 /* DialPadController.swift */,
+			);
+			path = Dialpad;
+			sourceTree = "<group>";
+		};
+		07CBD0BA2194974F001A1A50 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				07CBD0BD2194D34B001A1A50 /* Contact.swift */,
+				07CBD0BF2194D645001A1A50 /* PhoneDetails.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		07CBD0BB21949755001A1A50 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		07CBD0BC21949773001A1A50 /* Controllers */ = {
+			isa = PBXGroup;
+			children = (
+				0739479B21921A1C00F621C2 /* ContactListViewController.swift */,
+				0733317021C13BD600B3A458 /* SearchbarTitleView.swift */,
+				0733316E21C1335300B3A458 /* ContactListVCWithSHSearchbarFloating.swift */,
+				0704F81821C0205800443F74 /* ContactListViewControllerDefault.swift */,
+			);
+			path = Controllers;
+			sourceTree = "<group>";
+		};
+		0EB195E88A3E577A639B5406 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				0817BC87DBD6D94495AB6AED /* Pods_CheckNCall.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		AC2CB06B02D339019D2A0573 /* Pods */ = {
+			isa = PBXGroup;
+			children = (
+				25C1F24B9C7527838DF43264 /* Pods-CheckNCall.debug.xcconfig */,
+				1D14234AD3C960D3C1310FA4 /* Pods-CheckNCall.release.xcconfig */,
+			);
+			name = Pods;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		0739479521921A1C00F621C2 /* CheckNCall */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 073947AA21921A1E00F621C2 /* Build configuration list for PBXNativeTarget "CheckNCall" */;
+			buildPhases = (
+				DEEFE03B828ACC26B2A4C93C /* [CP] Check Pods Manifest.lock */,
+				0739479221921A1C00F621C2 /* Sources */,
+				0739479321921A1C00F621C2 /* Frameworks */,
+				0739479421921A1C00F621C2 /* Resources */,
+				6C137BE3562D2BA6A998C988 /* [CP] Embed Pods Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = CheckNCall;
+			productName = CheckNCall;
+			productReference = 0739479621921A1C00F621C2 /* CheckNCall.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		0739478E21921A1C00F621C2 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastSwiftUpdateCheck = 0940;
+				LastUpgradeCheck = 0940;
+				ORGANIZATIONNAME = Muzenly;
+				TargetAttributes = {
+					0739479521921A1C00F621C2 = {
+						CreatedOnToolsVersion = 9.4.1;
+						LastSwiftMigration = 0940;
+					};
+				};
+			};
+			buildConfigurationList = 0739479121921A1C00F621C2 /* Build configuration list for PBXProject "CheckNCall" */;
+			compatibilityVersion = "Xcode 9.3";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 0739478D21921A1C00F621C2;
+			productRefGroup = 0739479721921A1C00F621C2 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				0739479521921A1C00F621C2 /* CheckNCall */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		0739479421921A1C00F621C2 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				073947A621921A1E00F621C2 /* LaunchScreen.storyboard in Resources */,
+				073947A321921A1E00F621C2 /* Assets.xcassets in Resources */,
+				073947A121921A1C00F621C2 /* Main.storyboard in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		6C137BE3562D2BA6A998C988 /* [CP] Embed Pods Frameworks */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputPaths = (
+				"${SRCROOT}/Pods/Target Support Files/Pods-CheckNCall/Pods-CheckNCall-frameworks.sh",
+				"${BUILT_PRODUCTS_DIR}/Alamofire/Alamofire.framework",
+				"${BUILT_PRODUCTS_DIR}/ChameleonFramework/ChameleonFramework.framework",
+				"${BUILT_PRODUCTS_DIR}/CocoaAsyncSocket/CocoaAsyncSocket.framework",
+				"${BUILT_PRODUCTS_DIR}/CocoaLumberjack/CocoaLumberjack.framework",
+				"${BUILT_PRODUCTS_DIR}/KissXML/KissXML.framework",
+				"${BUILT_PRODUCTS_DIR}/Mantle/Mantle.framework",
+				"${BUILT_PRODUCTS_DIR}/NoChat/NoChat.framework",
+				"${BUILT_PRODUCTS_DIR}/ObjectMapper/ObjectMapper.framework",
+				"${BUILT_PRODUCTS_DIR}/PhoneNumberKit/PhoneNumberKit.framework",
+				"${BUILT_PRODUCTS_DIR}/ReachabilitySwift/Reachability.framework",
+				"${BUILT_PRODUCTS_DIR}/Realm/Realm.framework",
+				"${BUILT_PRODUCTS_DIR}/RealmSwift/RealmSwift.framework",
+				"${BUILT_PRODUCTS_DIR}/SHSearchBar/SHSearchBar.framework",
+				"${BUILT_PRODUCTS_DIR}/SwiftyJSON/SwiftyJSON.framework",
+				"${BUILT_PRODUCTS_DIR}/XMPPFramework/XMPPFramework.framework",
+				"${BUILT_PRODUCTS_DIR}/YapDatabase/YapDatabase.framework",
+				"${BUILT_PRODUCTS_DIR}/libidn/libidn.framework",
+			);
+			name = "[CP] Embed Pods Frameworks";
+			outputPaths = (
+				"${TARGET_BUILD_DIR}/${FRAMEWORKS_FOLDER_PATH}/Alamofire.framework",
+				"${TARGET_BUILD_DIR}/${FRAMEWORKS_FOLDER_PATH}/ChameleonFramework.framework",
+				"${TARGET_BUILD_DIR}/${FRAMEWORKS_FOLDER_PATH}/CocoaAsyncSocket.framework",
+				"${TARGET_BUILD_DIR}/${FRAMEWORKS_FOLDER_PATH}/CocoaLumberjack.framework",
+				"${TARGET_BUILD_DIR}/${FRAMEWORKS_FOLDER_PATH}/KissXML.framework",
+				"${TARGET_BUILD_DIR}/${FRAMEWORKS_FOLDER_PATH}/Mantle.framework",
+				"${TARGET_BUILD_DIR}/${FRAMEWORKS_FOLDER_PATH}/NoChat.framework",
+				"${TARGET_BUILD_DIR}/${FRAMEWORKS_FOLDER_PATH}/ObjectMapper.framework",
+				"${TARGET_BUILD_DIR}/${FRAMEWORKS_FOLDER_PATH}/PhoneNumberKit.framework",
+				"${TARGET_BUILD_DIR}/${FRAMEWORKS_FOLDER_PATH}/Reachability.framework",
+				"${TARGET_BUILD_DIR}/${FRAMEWORKS_FOLDER_PATH}/Realm.framework",
+				"${TARGET_BUILD_DIR}/${FRAMEWORKS_FOLDER_PATH}/RealmSwift.framework",
+				"${TARGET_BUILD_DIR}/${FRAMEWORKS_FOLDER_PATH}/SHSearchBar.framework",
+				"${TARGET_BUILD_DIR}/${FRAMEWORKS_FOLDER_PATH}/SwiftyJSON.framework",
+				"${TARGET_BUILD_DIR}/${FRAMEWORKS_FOLDER_PATH}/XMPPFramework.framework",
+				"${TARGET_BUILD_DIR}/${FRAMEWORKS_FOLDER_PATH}/YapDatabase.framework",
+				"${TARGET_BUILD_DIR}/${FRAMEWORKS_FOLDER_PATH}/libidn.framework",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${SRCROOT}/Pods/Target Support Files/Pods-CheckNCall/Pods-CheckNCall-frameworks.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+		DEEFE03B828ACC26B2A4C93C /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-CheckNCall-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+/* End PBXShellScriptBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		0739479221921A1C00F621C2 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				0743CAA021C5878D001361E8 /* ReachabilityManager.swift in Sources */,
+				0743CAC721C58B7F001361E8 /* Constants.swift in Sources */,
+				0743CACB21C58FB9001361E8 /* OTRStreamManagementYapStorage.m in Sources */,
+				0743CA9521C58662001361E8 /* XMPPHandler.swift in Sources */,
+				0743CAB621C58A51001361E8 /* MessageDao.swift in Sources */,
+				07CBD0BE2194D34B001A1A50 /* Contact.swift in Sources */,
+				0743CA9E21C58742001361E8 /* RealmManager.swift in Sources */,
+				07CBD0C02194D645001A1A50 /* PhoneDetails.swift in Sources */,
+				0739479E21921A1C00F621C2 /* SecondViewController.swift in Sources */,
+				0743CAC221C58B28001361E8 /* RequestUtils.swift in Sources */,
+				0743CAAA21C588FE001361E8 /* MucLight.swift in Sources */,
+				0743CA9921C586B1001361E8 /* XMPPUtils.swift in Sources */,
+				0743CAD121C590BB001361E8 /* OTRYapDatabaseObject.m in Sources */,
+				0743CAB821C58A6D001361E8 /* MessageArchive.swift in Sources */,
+				07E8F58321B93165006A10D5 /* DialPadController.swift in Sources */,
+				0743CAB021C5898D001361E8 /* MessageHandlerDelegate.swift in Sources */,
+				0743CAB221C589BE001361E8 /* MessageHandler.swift in Sources */,
+				0743CAA421C587D6001361E8 /* PrivacyLists.swift in Sources */,
+				0743CAAC21C58916001361E8 /* MucLightDelegate.swift in Sources */,
+				0743CAC421C58B53001361E8 /* CncUtils.swift in Sources */,
+				0733316F21C1335300B3A458 /* ContactListVCWithSHSearchbarFloating.swift in Sources */,
+				0743CABE21C58AD0001361E8 /* ConversationModel.swift in Sources */,
+				0743CA9C21C586F2001361E8 /* TestXMPPDatabaseImpl.swift in Sources */,
+				0739479A21921A1C00F621C2 /* AppDelegate.swift in Sources */,
+				0743CACE21C5904A001361E8 /* OTRStreamManagementStorageObject.m in Sources */,
+				0739479C21921A1C00F621C2 /* ContactListViewController.swift in Sources */,
+				0743CAB421C58A0E001361E8 /* MessageEnums.swift in Sources */,
+				0743CABC21C58AB2001361E8 /* DatabaseProtocol.swift in Sources */,
+				0743CAC021C58AFD001361E8 /* ConversationDao.swift in Sources */,
+				0704F81921C0205800443F74 /* ContactListViewControllerDefault.swift in Sources */,
+				0743CA9321C58538001361E8 /* XMPPConnection.swift in Sources */,
+				0743CAA221C587B5001361E8 /* PushNotification.swift in Sources */,
+				0743CAA821C58833001361E8 /* NumberUtils.swift in Sources */,
+				0743CAAE21C5896A001361E8 /* MessageModel.swift in Sources */,
+				0743CA9721C58686001361E8 /* XMPPHandlerDelegate.swift in Sources */,
+				0743CABA21C58A95001361E8 /* DateTime.swift in Sources */,
+				0733317121C13BD600B3A458 /* SearchbarTitleView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXVariantGroup section */
+		0739479F21921A1C00F621C2 /* Main.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				073947A021921A1C00F621C2 /* Base */,
+			);
+			name = Main.storyboard;
+			sourceTree = "<group>";
+		};
+		073947A421921A1E00F621C2 /* LaunchScreen.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				073947A521921A1E00F621C2 /* Base */,
+			);
+			name = LaunchScreen.storyboard;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		073947A821921A1E00F621C2 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 11.0;
+				MTL_ENABLE_DEBUG_INFO = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		073947A921921A1E00F621C2 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 11.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		073947AB21921A1E00F621C2 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 25C1F24B9C7527838DF43264 /* Pods-CheckNCall.debug.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = PVPZ3PD249;
+				INFOPLIST_FILE = CheckNCall/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 11.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.checkncall.iosapp.CheckNCall;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_OBJC_BRIDGING_HEADER = "CheckNCall/New Group/StreamManagement/CheckNCall-Bridging-Header.h";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 4.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		073947AC21921A1E00F621C2 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 1D14234AD3C960D3C1310FA4 /* Pods-CheckNCall.release.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = PVPZ3PD249;
+				INFOPLIST_FILE = CheckNCall/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 11.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.checkncall.iosapp.CheckNCall;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_OBJC_BRIDGING_HEADER = "CheckNCall/New Group/StreamManagement/CheckNCall-Bridging-Header.h";
+				SWIFT_VERSION = 4.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		0739479121921A1C00F621C2 /* Build configuration list for PBXProject "CheckNCall" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				073947A821921A1E00F621C2 /* Debug */,
+				073947A921921A1E00F621C2 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		073947AA21921A1E00F621C2 /* Build configuration list for PBXNativeTarget "CheckNCall" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				073947AB21921A1E00F621C2 /* Debug */,
+				073947AC21921A1E00F621C2 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 0739478E21921A1C00F621C2 /* Project object */;
+}
